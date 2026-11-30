@@ -1,3 +1,4 @@
-/build/
-/install/
-/docs/
+**/build/
+**/install/
+**/docs/
+.vscode/
